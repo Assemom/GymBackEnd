@@ -1,0 +1,6 @@
+@GymBackEnd_HostAddress = http://localhost:5167
+
+GET {{GymBackEnd_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
